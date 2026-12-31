@@ -1,6 +1,15 @@
 # dsh-action-action
 
+[中文](README.md) | **English**
+
 Pick an action next to the chat input and send your message with it. The model receives an `<action>` context block (who did what to whom, and what was said), and can answer with an action of its own through tools. Every action plays a short animated overlay on screen.
+
+## Screenshots
+
+| | |
+|:---:|:---:|
+| ![Pat](screenshots/01-pat.jpg) | ![Feed](screenshots/02-feed.jpg) |
+| ![Hug](screenshots/03-hug.jpg) | ![Flick](screenshots/04-flick.jpg) |
 
 ## Install
 

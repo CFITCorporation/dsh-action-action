@@ -1,6 +1,15 @@
 # dsh-action-action
 
+**中文** | [English](README.en.md)
+
 在输入框旁选一个动作，随消息一起发出去。模型会收到 `<action>` 上下文块（谁对谁做了什么、说了什么），也可以用工具回敬一个动作。每个动作在屏幕上都会播一段短动画。
+
+## 截图
+
+| | |
+|:---:|:---:|
+| ![摸摸头](screenshots/01-pat.jpg) | ![投喂](screenshots/02-feed.jpg) |
+| ![抱抱](screenshots/03-hug.jpg) | ![弹脑门](screenshots/04-flick.jpg) |
 
 ## 安装
 
