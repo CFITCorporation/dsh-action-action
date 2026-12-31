@@ -1,0 +1,14 @@
+# 依赖
+node_modules/
+
+# 覆盖率 / 缓存
+coverage/
+.cache/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 本机运行产物
+*.log
+settings.json

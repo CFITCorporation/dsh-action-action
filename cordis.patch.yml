@@ -1,0 +1,6 @@
+- insert:
+    - id: dsh-action-action
+      name: dsh-action-action
+      config:
+        enabled: true
+        pendingTtlMs: 1800000

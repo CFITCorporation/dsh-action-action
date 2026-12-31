@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Action Action",
+    "description": "Pick an action from the composer tool row to inject an <action> context block for the model; the model can reply with action tools, and all 15 actions are animated."
+  }
+}

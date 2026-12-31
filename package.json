@@ -1,0 +1,62 @@
+{
+  "name": "dsh-action-action",
+  "version": "0.1.0",
+  "description": "动作互动插件：在输入框旁选一个动作随消息注入给模型（<action> 上下文块），模型可用 list_actions / perform_action 回敬动作；15 个动作各有一段动画浮层。",
+  "type": "module",
+  "main": "lib/index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CFITCorporation/dsh-action-action.git"
+  },
+  "homepage": "https://github.com/CFITCorporation/dsh-action-action#readme",
+  "bugs": {
+    "url": "https://github.com/CFITCorporation/dsh-action-action/issues"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "assets",
+    "locale/*.json",
+    "icon.svg",
+    "icon-180.png",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "docs"
+  ],
+  "engines": {
+    "node": ">=22.19"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    },
+    "compatibility": {
+      "profiles": [
+        "web"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "action"
+  ],
+  "license": "MIT"
+}
